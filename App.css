@@ -1,0 +1,244 @@
+.homePageWrapper{
+  height:100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color:#fff;
+}
+
+.formWrapper{
+  background-color: #282a36;
+  padding: 20px;
+  border-radius: 10px;
+  width:400px;
+  max-width:90%;
+}
+
+footer{
+  position: fixed;
+  bottom: 0;
+}
+
+footer a{
+  color:#4aee88;
+}
+
+.inputGroup{
+  display: flex;
+  flex-direction: column;
+
+
+}
+
+.mainLabel{
+  margin-bottom: 20px;
+  margin-top: 0px;
+}
+
+.homePageLogo{
+  height:120px;
+  margin-bottom: 30px;
+} 
+
+.inputBox{
+  padding: 10px;
+  border-radius:5px;
+  outline:none;
+  border: none;
+  margin-bottom: 14px;
+}
+
+.sidebar-buttons {
+  position: absolute;
+  bottom: 60px; /* Fixed at bottom */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5px;
+}
+
+.btn{
+  border:none;
+  padding: 10px;
+  border-radius:5px;
+  font-size:17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out; 
+}
+
+.joinBtn, .leaveBtn{
+  background: #4aee88;
+    width: 70px;
+  
+  margin-left:auto;
+}
+.joinBtn:hover, .leaveBtn:hover{
+  background-color:#4aa9ed;
+}
+
+.createInfo{
+  margin:0 auto;
+  margin-top:20px;
+
+}
+
+.createNewBtn{
+  color:#4aee88;
+  text-decoration: none;
+  border-bottom: 1px solid #4aee88;
+  transition: all 0.3s ease-in-out; 
+
+}
+.createNewBtn:hover,footer a:hover{
+  color:#368654;
+  border-color: #368654;
+}
+
+.mainWrap{
+  display: grid;
+  grid-template-columns: 255px 1fr;
+  height:100vh;
+  /* overflow: hidden; */
+}
+
+.aside{
+  
+  background: #1c1e29;
+   padding: 12px; 
+  color:#fff;
+  display: flex;
+  flex-direction: column;
+  position:relative; 
+  height: 100vh;
+  /* overflow: hidden; */
+
+}
+
+.asideInner{
+  flex:1;
+  overflow-y: auto;
+  max-height: calc(100vh - 130px);
+}
+
+/* .clientList{
+  display: flex;
+  align-items: center;
+  flex-wrap:wrap;
+  gap:15px;
+  /* justify-content: center; */
+  /* padding: 10px;
+
+}
+
+.client{
+   display: flex;
+    align-items: center;
+    gap: 2px; /* ✅ Space between avatar and name */
+    
+    /* padding: 8px 12px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    flex-direction: column;
+    text-align: center;
+
+} */ 
+
+.clientList {
+  display: flex;
+  flex-wrap: wrap; /* ✅ Allows avatars to move to the next row if needed */
+  gap: 2px; /* ✅ Adds spacing between avatars */
+  justify-content:center; /* ✅ Centers the avatars */
+  padding: 2px;
+}
+
+.client {
+  display: flex;
+  flex-direction: column; /* ✅ Places username below avatar */
+  align-items: center;
+  text-align: center;
+
+  padding: 5px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  margin: 1px; /* ✅ Adds space around each client */
+}
+
+
+.userName{
+  margin-top:2px;
+  font-size: 18px;
+}
+
+.logo{
+  border-bottom: 1px solid #424242;
+  padding-bottom: 10px;
+}
+
+.logoImage{
+  height:130px;
+}
+
+.leaveBtn{
+  width:100%;
+  margin-top: 20px;
+  
+
+}
+
+
+
+.editor-container {
+  flex: 1;
+   height:100vh;
+
+  
+  /* overflow: auto;  */
+  overflow-y: auto;
+   /* transition: height 0.2s ease-in-out; */
+  
+  color: #ffffff;
+  font-size: 20px;
+}
+
+
+.select-dropdown {
+  padding: 8px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  background: #282a36;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 10px;
+  margin-right: 10px;
+}
+
+.select-dropdown:hover {
+  border-color: #4aee88;
+}
+
+.select-dropdown:focus {
+  outline: none;
+  border-color: #4aa9ed;
+}
+
+/* .editor-container {
+  height:100%;
+  overflow: auto;
+  background-color: #1e1e1e; /* Default background */
+  /* color: #ffffff;
+  font-size: 20px;
+} */ 
+
+.avatar {
+  width: 40px;  /* ✅ Set avatar size */
+  height: 40px;
+  border-radius: 50%; /* ✅ Circular avatar */
+  object-fit: cover;  /* ✅ Ensures image fills the circle */
+}
